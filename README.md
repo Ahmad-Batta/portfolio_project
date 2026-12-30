@@ -1,31 +1,17 @@
-# Personal Developer Portfolio
+# Ahmad Bata — developer portfolio
 
-## Project Overview
+[Portfolio](https://ahmad-batta.github.io/portfolio_project/) · [All projects](https://ahmad-batta.github.io/portfolio_project/projects.html)
 
-This is my personal portfolio website built entirely from scratch. It serves as a digital resume and a centralized place to showcase my software development projects, skills, and contact information. The project focuses on clean code, semantic HTML, and pure CSS without relying on external frameworks like Bootstrap, demonstrating a strong understanding of front-end fundamentals.
+Open index.html directly or serve the repository root with any static server.
+Both pages use relative paths, local Bootstrap 5.3.3 layout utilities, custom CSS and a small navigation script.
+The Download CV link uses the original Ahmad_Bata_resume.pdf on the same origin.
 
-## Feature List
+The project archive lives in projects.html. Selected projects also appear in index.html.
+Include demo and repository links only when they point to the corresponding public project.
 
-- **Zero Frameworks:** Built with pure HTML5 and CSS3.
-- **Modern Layouts:** Utilizes CSS Grid and Flexbox for a clean, structural design.
-- **Custom Animations:** Includes smooth floating animations in the hero section and interactive hover effects on buttons and project cards.
-- **Project Showcase:** A dedicated section displaying recent work with direct links to GitHub repositories and live demos.
-- **Responsive Design:** Structured to be adaptable across different screen sizes.
+Pushing to main triggers the GitHub Pages workflow. It stages the public HTML, CSS, script, resume, portrait and assets in a separate directory before upload.
 
-## How to View or Run the Project
+Manrope and Newsreader are distributed under the SIL Open Font License. Bootstrap Grid and Bootstrap Icons use the MIT license. See assets for attributions.
+The apartment photo is from the [Airbnb interface project](https://github.com/Ahmad-Batta/Airbnb_cloning_task).
 
-Since this is a static website, no complex build steps or server configurations are required.
-
-1. Clone this repository to your local machine:
-   ```bash
-   git clone [https://github.com/Ahmad-Batta/portfolio_project.git](https://github.com/Ahmad-Batta/portfolio_project.git)
-   ```
-
-## Design Notes & Mockups:
-
-The UI was carefully planned and designed before implementation. You can view the complete wireframes and mockups designed in Figma here:
-
-https://www.figma.com/design/bRgpK8Sl8zsvOEUf2wLelJ/portfolio_project?node-id=0-1&t=xUivKxi7dtfRlyck-1
-
-Live-url to the website :
-https://ahmad-batta.github.io/portfolio_project/
+[Original Figma design](https://www.figma.com/design/bRgpK8Sl8zsvOEUf2wLelJ/portfolio_project?node-id=0-1)
